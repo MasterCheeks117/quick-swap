@@ -1,0 +1,36 @@
+{
+  "format": 2,
+  "id": "quick-swap",
+  "name": "Quick Swap",
+  "version": "1.0.0",
+  "author": "MasterCheeks117",
+  "description": "DOOM Eternal style weapon swapping: a new weapon can fire the moment it is in Ratchet's hands, and swapping cuts the last weapon's recovery short.",
+  "license": "MIT",
+  "type": "script",
+  "api": "1.1",
+  "multiplayer": "gameplay",
+  "scripts": ["main.luau"],
+  "games": { "rac2": ["ntsc", "ntsc2", "pal"] },
+  "hooks": [],
+  "settings": [
+    {
+      "key": "raise",
+      "name": "Swap speed",
+      "type": "choice",
+      "default": "instant",
+      "choices": [
+        { "value": "instant", "name": "Instant" },
+        { "value": "fast", "name": "Fast" },
+        { "value": "game", "name": "Original" }
+      ],
+      "description": "How soon a weapon can fire after you swap to it. Instant: at once. Fast: about half the normal wait. Original: the game's own wait."
+    },
+    {
+      "key": "cancel",
+      "name": "Swap out of recovery",
+      "type": "bool",
+      "default": true,
+      "description": "Swap as soon as the shot is out, instead of waiting for the weapon to recover. A swap pressed too early is remembered for a moment instead of being ignored."
+    }
+  ]
+}
