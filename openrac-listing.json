@@ -2,5 +2,6 @@
   "description": "DOOM Eternal style weapon swapping: a new weapon can fire the moment it is in Ratchet's hands, and you can swap out of the last weapon's recovery. For NTSC v1.01, NTSC v2.00 and PAL.",
   "tags": ["gameplay", "controls", "qol"],
   "impact": ["gameplay"],
+  "links": { "bugs": "https://github.com/MasterCheeks117/quick-swap/issues", "docs": "https://github.com/MasterCheeks117/quick-swap#readme" },
   "aiAssisted": true
 }

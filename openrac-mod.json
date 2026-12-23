@@ -2,7 +2,7 @@
   "format": 2,
   "id": "quick-swap",
   "name": "Quick Swap",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "MasterCheeks117",
   "description": "DOOM Eternal style weapon swapping: a new weapon can fire the moment it is in Ratchet's hands, and swapping cuts the last weapon's recovery short.",
   "license": "MIT",
