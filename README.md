@@ -3,6 +3,8 @@
 A script mod for Ratchet & Clank: Going Commando in OpenRAC. It makes weapon
 swaps quick, in the style of DOOM Eternal: fire, swap, fire again.
 
+![Ratchet swapping between weapons and firing each one right away](media/quickswap.gif)
+
 Works with all three discs OpenRAC supports: NTSC-U v1.01, NTSC-U v2.00
 (Greatest Hits) and PAL (Locked and Loaded).
 
